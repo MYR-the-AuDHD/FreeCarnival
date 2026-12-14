@@ -59,7 +59,10 @@ go run . -- ARGS
 - **Repair support**: Automatically fix broken installs using the verify command
 
 
-##### MY NOTES #####
+
+
+
+### MY NOTES ###
 
 I'm looking to add IndieGala support to Heroic Games Launcher and the purpose of this fork is in case I need to make changes to FreeCarnival.
 
