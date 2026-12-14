@@ -1,3 +1,5 @@
+### FROM ORIGINAL AUTHOR ###
+
 # FreeCarnival
 
 FreeCarnival is a free and open-source CLI for managing your IndieGala library.
@@ -55,3 +57,10 @@ go run . -- ARGS
 - **File verification**: SHA256 verification of downloaded chunks and installed files
 - **Structured logging**: Configurable log levels (debug, info, warn, error)
 - **Repair support**: Automatically fix broken installs using the verify command
+
+
+##### MY NOTES #####
+
+I'm looking to add IndieGala support to Heroic Games Launcher and the purpose of this fork is in case I need to make changes to FreeCarnival.
+
+Kohend (https://github.com/kohend) was working on the same feature a few years ago and seemed to have it working somewhat, though their branch of FreeCarnival was written in Rust, while the current main version is written in Go. I'm not sure if they rewrote it or if the original author did.
